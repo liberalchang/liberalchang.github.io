@@ -52,7 +52,7 @@ function setupKeyboardNavigation(currentChapter, totalChapters) {
             const nextChapter = String(currentChapter + 1).padStart(2, '0');
             window.location.href = `chapter_${nextChapter}.html`;
         } else if (e.key === 'Escape') {
-            window.location.href = 'index.html';
+            window.location.href = './';
         }
     });
 }
